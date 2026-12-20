@@ -1,0 +1,5 @@
+fastapi>=0.118,<1
+uvicorn[standard]>=0.34,<1
+boto3[crt]>=1.42,<2
+pillow>=11,<14
+qrcode>=8,<9
